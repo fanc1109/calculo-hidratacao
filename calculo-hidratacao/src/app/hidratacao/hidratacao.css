@@ -1,0 +1,124 @@
+/* 1. ESTILO GERAL E DO CARTÃO 
+  Criamos um cartão flutuante com sombra suave para dar destaque 
+*/
+
+.card-calculadora {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #d6f7ff;
+  max-width: 400px; /* Limita a largura para não ficar gigante em telas grandes */
+  margin: 40px auto; /* Centraliza o cartão na tela */
+  padding: 30px;
+  border-radius: 12px; /* Cantos arredondados (amigável) */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); /* Sombra para dar profundidade */
+}
+
+/* 2. TIPOGRAFIA E TÍTULO 
+  Cor azul para remeter ao tema da hidratação
+*/
+.card-calculadora h1 {
+  color: #0288d1; /* Azul principal */
+  font-size: 24px;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+/* 3. GRUPOS DE INPUTS E LABELS 
+  Espaçamento para não confundir o utilizador
+*/
+.grupo-input {
+  margin-bottom: 20px;
+}
+
+.grupo-input label {
+  display: block;
+  font-weight: 600;
+  color: #424242; /* Cinza escuro para facilitar a leitura */
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* 4. ESTILO DOS CAMPOS DE PREENCHIMENTO (INPUTS E SELECT)
+  Grandes o suficiente para clicar com o dedo em telemóveis (UX)
+*/
+.grupo-input input,
+.grupo-input select {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid #e0e0e0; /* Borda cinza clara */
+  border-radius: 8px;
+  font-size: 16px;
+  color: #333;
+  box-sizing: border-box; /* Garante que o padding não quebre a largura */
+  transition: all 0.3s ease; /* Animação suave */
+}
+
+/* Estado visual quando o utilizador clica no campo (Focus) */
+.grupo-input input:focus,
+.grupo-input select:focus {
+  border-color: #03a9f4; /* Fica azul quando selecionado */
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(3, 169, 244, 0.15); /* Efeito de brilho */
+}
+
+/* 5. BOTÃO PRINCIPAL 
+  Tem que ser a coisa que mais chama a atenção (Call to Action)
+*/
+.btn-principal {
+  width: 100%;
+  background-color: #0288d1; /* Azul forte */
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Efeito ao passar o rato (Hover) e ao clicar (Active) */
+.btn-principal:hover {
+  background-color: #0277bd; /* Azul mais escuro */
+}
+.btn-principal:active {
+  transform: scale(0.98); /* Dá a sensação de que o botão foi afundado */
+}
+
+/* 6. ÁREA DE RESULTADOS 
+  Cor de fundo diferente para separar a "Ação" do "Resultado"
+*/
+.area-resultado {
+  margin-top: 24px;
+  padding: 20px;
+  background-color: #e1f5fe; /* Fundo azul muito claro */
+  border-radius: 8px;
+  text-align: center;
+  color: #01579b; /* Texto azul escuro para ter contraste */
+  animation: aparecer 0.4s ease-out; /* Animação de surgimento */
+}
+
+.area-resultado p {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+}
+
+.area-resultado .destaque {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 5px;
+  color: #0277bd;
+}
+
+.area-resultado .subtexto {
+  font-size: 13px;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Pequena animação para o resultado aparecer de forma elegante */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
