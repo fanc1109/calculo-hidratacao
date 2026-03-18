@@ -1,0 +1,8 @@
+<h1>Calculadora de hidratação</h1>
+<input type="number" [(ngModel)]="peso" placeholder="Peso (Kg)" required>
+<input type="string" [(ngModel)]="atividade" placeholder="Sua atividade física é? (Sedentário,Moderado,Intenso)">
+<button (click)="calcularHidratacao()">Calcular</button>
+<div *ngIf="peso > 0">
+  <p>Seu resultado é:{{ resultado  }}</p>
+  <p>Ou seja <strong>{{ resultado2 | number: '1' }}</strong></p>
+</div>
